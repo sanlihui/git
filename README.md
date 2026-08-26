@@ -9,6 +9,7 @@
 .
 ├── preprocess.py        # 数据预处理：parquet -> 特征 x_cont / x_cat / y
 ├── train_ft.py          # 训练 FT-Transformer + 输出指标 / 混淆矩阵 / loss 曲线
+├── rtdl_revisiting_models.py  # FT-Transformer 模型源码（已内置，无需 pip 安装）
 ├── 优化报告.md           # 特征泄漏修复与前后指标对比报告
 ├── 进度报告.md           # 口语化进度说明
 ├── requirements.txt     # 依赖
@@ -41,6 +42,8 @@ pip install -r requirements.txt
 ```
 
 > torch 用 CPU 版即可（`pip install torch` 默认装 CPU 版），速度慢一些但能跑；有 NVIDIA 显卡可自行装 CUDA 版。
+>
+> FT-Transformer 模型源码已内置在本仓库的 `rtdl_revisiting_models.py` 中，`train_ft.py` 直接引用本地文件，**无需另外安装**（`requirements.txt` 里也没有这个包）。
 
 ## 四、运行
 
