@@ -1,0 +1,41 @@
+# ---- 数据（方案A：不提交到仓库，单独分发）----
+data/
+valid_input.parquet等3个文件/
+
+# ---- 生成物 / 模型输出 ----
+features/
+plots/
+model_ft_best.pt
+res.csv
+submission.csv
+
+# ---- 备份 / 临时 / 诊断脚本 ----
+_backup_leaky/
+__pycache__/
+*.pyc
+_img_tmp/
+_docx_text.txt
+_pdf_text.txt
+_explore.py
+_explore2.py
+_parquet_schema.py
+_diag1.py
+_diag2.py
+_diag3.py
+ft_transformer_demo.py
+
+# ---- 文档（PDF / docx 不进仓库）----
+*.pdf
+*.docx
+
+# ---- 医学项目（不属于本仓库）----
+yixueshuju/
+preprocess_med.py
+
+# ---- 其它目录 ----
+contrastive_transformers_ids/
+.claude/
+
+# ---- 系统 ----
+.DS_Store
+Thumbs.db
